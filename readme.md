@@ -1,4 +1,4 @@
-# OrderStream — E-Commerce Data Engineering Pipeline
+# OrderStream E-Commerce Data Engineering Pipeline
 
 An end-to-end data engineering pipeline built on **Databricks**, following the
 **Medallion Architecture** (Bronze → Silver → Gold) to turn ~1.3M rows of raw
